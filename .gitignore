@@ -1,0 +1,6 @@
+.vscode/
+.github/
+*.dump
+*.log
+.env
+.env.*
